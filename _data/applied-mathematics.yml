@@ -250,7 +250,6 @@
   show some ongoing developments on adaptive sampling strategies for improving
   learning of solutions of PDEs by PINN using NGD."
 - date: "Thursday 26 November 2026"
-  next: "yes"
   author: <a href="https://lauragrazioli.github.io/">Laura Grazioli</a>
   univ: "CNRS & CERMICS, École nationale des ponts et chaussées"
   hour: "10:30"
