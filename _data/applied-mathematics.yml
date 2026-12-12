@@ -203,7 +203,23 @@
   univ: "Inria Paris (Sierra team)"
   hour: "10:30"
   where: Room B211
-  title: "TBA"
+  title: "The interplay of gradient methods and neural architectures: implicit and inductive biases"
+  abstract: "What do trained neural networks learn, and why? The first part of the talk is a
+  general introduction to how this question has been approached. Classical theory tends to
+  treat statistics and optimization separately. In neural networks the two are entangled,
+  since the architecture (an inductive bias) and the training algorithm (an implicit bias)
+  together determine which solution is found. Understanding learning therefore calls for
+  understanding the training dynamics, and the structure that emerges along the way.
+
+
+  The second part looks at one such emergent structure: sparsity in attention, the building
+  block of transformers. Attention heads often focus on a few inputs and take on distinct
+  roles, even when this is not needed. We study this in two simple models. A single head,
+  trained on a task that dense and sparse attention solve equally well, is driven toward
+  nearly one-hot attention. Several heads that must jointly extract a few relevant inputs
+  tend to specialize, each on a single input, although mixed solutions fit equally well.
+  These examples suggest that the architecture and gradient training together can produce
+  sparse structure that the loss alone does not ask for."
 - date: "Tuesday 15 December 2026"
   next: "yes"
   author: "Philippe Moireau"
