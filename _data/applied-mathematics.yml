@@ -4,7 +4,20 @@
   univ: "LIGM, Université Gustave Eiffel"
   hour: "10:30"
   where: Room B211
-  title: "TBA"
+  title: "From continuous optimization to discrete applied mathematics with positive spanning sets"
+  abstract: "Positive spanning sets go by many names (finite frames, conic bases),
+  and have been used in various areas of applied mathematics. In this talk, I will 
+  provide my perspective on positive spanning sets,and attempt to convince the 
+  audience that they can give rise to both useful algorithms and fascinating 
+  mathematical questions. I will first explain why I care about these objects, 
+  and how they arise in blackbox (continuous) optimization. This will serve 
+  as an introduction to positive spanning sets, and the main concepts from 
+  that literature. I will then show how some of their properties can be 
+  characterized using discrete structures, such as graphs and polytopes. 
+  Several questions about PSSs remain unanswered at the time I write 
+  this abstract. Regardless of whether this is still the case at seminar time, 
+  I will explain what those questions are, and the impact their answers 
+  may have on blackbox optimization and beyond."
 - date: "Wednesday 3 February 2027"
   next: "yes"
   author: "Andrea Braides"
