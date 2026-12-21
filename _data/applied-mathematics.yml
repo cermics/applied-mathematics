@@ -241,7 +241,6 @@
   These examples suggest that the architecture and gradient training together can produce
   sparse structure that the loss alone does not ask for."
 - date: "Tuesday 15 December 2026"
-  next: "yes"
   author: "Philippe Moireau"
   univ: "CMAP, École Polytechnique"
   hour: "10:30"
