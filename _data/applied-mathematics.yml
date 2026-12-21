@@ -18,6 +18,13 @@
   this abstract. Regardless of whether this is still the case at seminar time, 
   I will explain what those questions are, and the impact their answers 
   may have on blackbox optimization and beyond."
+- date: "Thursday 18 February 2027"
+  next: "yes"
+  author: <a href="https://sebastienriffaud.github.io/">Sébastien Riffaud</a>
+  univ: "EPFL"
+  hour: "10:30"
+  where: Room B211
+  title: "TBA"
 - date: "Wednesday 3 February 2027"
   next: "yes"
   author: "Andrea Braides"
